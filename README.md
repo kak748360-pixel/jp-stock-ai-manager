@@ -1,2 +1,2 @@
-# jp-stock-ai-manager
+# stock-ai-manager
 X
